@@ -7,7 +7,7 @@ contornar iCloud, Activation Lock ou MDM:
 
 | Plataforma | Versão | Interface | Pacotes |
 |---|---|---|---|
-| **Linux x64 / ARM64** | **1.6.5** | Avalonia 11.3 · .NET 8 | `.deb` · AppImage |
+| **Linux x64 / ARM64** | **1.6.11** | Avalonia 11.3 · .NET 8 | `.deb` · AppImage |
 | **Windows 10/11 x64** | **1.6.2** | WPF · .NET 8 | instalador · patch · ZIP |
 
 > **Código-fonte privado.** Este repositório publica apenas binários e pacotes.
@@ -18,7 +18,7 @@ contornar iCloud, Activation Lock ou MDM:
 
 | Plataforma | Release | Assets |
 |---|---|---|
-| **Linux 1.6.5** | [`linux-v1.6.5`](https://github.com/anymousdark/diagnostico-idevice/releases/tag/linux-v1.6.5) | `.deb` amd64, `.deb` arm64, AppImage x86_64, `SHA256SUMS` |
+| **Linux 1.6.5** | [`linux-v1.6.11`](https://github.com/anymousdark/FDR/releases#release-linux-v1.6.11) | `.deb` amd64, `.deb` arm64, AppImage x86_64, `SHA256SUMS` |
 | **Windows 1.6.2** | [`app-v1.6.2`](https://github.com/anymousdark/diagnostico-idevice/releases/tag/app-v1.6.2) | instalador, setup, ZIP, patches delta |
 
 ## Documentação
